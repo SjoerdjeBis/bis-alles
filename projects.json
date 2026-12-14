@@ -178,8 +178,8 @@
         {
           "file": "sync.yml",
           "name": "Voetbalagenda sync",
-          "schedule": "elk uur",
-          "maxAgeHours": 6
+          "schedule": "elk uur (GitHub draait hem 1-2× per dag)",
+          "maxAgeHours": 24
         }
       ]
     }
